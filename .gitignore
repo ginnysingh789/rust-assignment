@@ -1,0 +1,19 @@
+# Rust target build output
+/target/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE configuration
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporary Excel lock files
+~$*.xlsx
+~$*.xls
+
+# Output directory artifacts
+/output/*.csv
